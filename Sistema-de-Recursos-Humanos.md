@@ -2,11 +2,12 @@
 
 Se muestra la ventana Administrador de Personal esta ventana esta dividida en 3 cuerpos, la parte superior para la selección de filtros de busqueda, la parte media nos muestra el resultado de la busqueda (listado de trabajadores) y la parte inferior nos muestra informacion del trabajador seleccionado: Boletas de pagos, asistencia diaria, vacaciones, marcacion especial, turno horarios normales, justificacion de asistencia y solicitudes de asistencia y autoriza. horas extras.
 
-[[File:media/image1.png|627x524px]]
+
+![](C:\Users\admin\Pictures\Saved Pictures\rrhh)
 
 Selección del filtro de busqueda y listado de trabajadores (resultado de la busqueda)
 
-[[File:media/image1.png|584x276px]]
+
 
 === BOLETAS DE PAGO:  ===
 
